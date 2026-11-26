@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Lora, Source_Sans_3 } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import NavBar from "@/app/components/NavBar";
 import ServiceWorkerRegister from "@/app/components/ServiceWorkerRegister";
 import "./globals.css";
@@ -88,6 +89,7 @@ export default function RootLayout({
         <ServiceWorkerRegister />
         <NavBar />
         {children}
+        <Analytics />
       </body>
     </html>
   );
